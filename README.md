@@ -38,11 +38,9 @@ $\hbar/2$ of each electron are quantum quantities that enter as known numbers.
 
 **M** obeys the Landau–Lifshitz–Gilbert equation with the spin-transfer torque:
 
-$$
-\frac{d\mathbf{M}}{dt} = -\gamma\,\mathbf{M}\times\mathbf{H}
-+ \frac{\gamma}{M_s}\,\mathbf{M}\times(\mathbf{M}\times\mathbf{J})
-+ \frac{\alpha}{M_s}\,\mathbf{M}\times\frac{d\mathbf{M}}{dt}
-$$
+```math
+\frac{d\mathbf{M}}{dt} = -\gamma\,\mathbf{M}\times\mathbf{H} + \frac{\gamma}{M_s}\,\mathbf{M}\times(\mathbf{M}\times\mathbf{J}) + \frac{\alpha}{M_s}\,\mathbf{M}\times\frac{d\mathbf{M}}{dt}
+```
 
 - **H** is the sum of three fields: the external field along *z*, the anisotropy field
   $H_k m_z$ along *z*, and the demagnetizing field $-M_s(N_x m_x, N_y m_y, N_z m_z)$.
@@ -58,9 +56,9 @@ time step.
 The precession around +*z* starts when the torque of the current balances the
 damping [5]:
 
-$$
+```math
 J = \alpha\left(H_{\mathrm{ext}} + H_k + \frac{(N_x - N_y)M_s}{2}\right)
-$$
+```
 
 This gives 26.8 µA without field and 38.7 µA (1.4 MA/cm²) at 125 mT. The simulations
 give the same values.
@@ -112,7 +110,7 @@ material with a uniaxial easy axis, create a `Nanoparticle` with its own values.
 
 - One uniform vector: there are no domains, spin waves or other micromagnetic effects.
 - There is no thermal field. The energy barrier between +*z* and −*z* is
-  $K_1 V \approx 51\,k_B T$ at 300 K.
+  $K_1 V \approx 51 k_B T$ at 300 K.
 - $\eta$ is constant. In a real device it depends on the angle and on the interfaces, so
   the currents are an ideal estimate. Heating is not included.
 - $K_1$ belongs to a film of 300 nm. Very thin films on TiO₂ are strained and their easy
